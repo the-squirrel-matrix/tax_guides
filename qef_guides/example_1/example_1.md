@@ -15,7 +15,7 @@ Suppose in 2025 you made 3 separate purchases of shares of VCN:
 | Transaction date | Transaction type | Symbol | Quantity | Price per share (CAD) | Total (CAD) | Commission/Fee (CAD) | Net (CAD) |
 | :---- | :---- | :---- | ----- | ----- | ----- | ----- | ----- |
 | 1 April 2025 | Buy | VCN | 500 | 48.31 | 24,155.00 | 10.00 | 24,165.00 |
-| 2 July 2025 | Buy | VCN | 100 | 54.87 | 5,487.00 | 10.00 | 5,487.00 |
+| 2 July 2025 | Buy | VCN | 100 | 54.77 | 5,477.00 | 10.00 | 5,487.00 |
 | 2 Sept 2025 | Buy | VCN | 100 | 58.53 | 5,835.00 | 10.00 | 5,845.00 |
 
 With these transactions, you now have three separate lots of shares purchased at three different times and each having its own cost basis. The cost basis of each lot must be tracked separately. 
