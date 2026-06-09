@@ -111,7 +111,7 @@ The important numbers for filling out Form 8621 are:
 Now we are ready to complete Form 8621\. 
 
 The first part is the information section. Complete your personal information, and add the Fund’s information.  
-![][image1]
+![Form 8621: Infmormation][image1]
 
 For Part I:
 
@@ -121,15 +121,15 @@ For Part I:
 * Line 4: You must determine the total value of shares that you owned at the end of the year. In this example, you owned 700 shares at the end of Dec 31, 2025, and the market value on that day was roughly $64.50 CAD. Using the Bank of Canada exchange rate on that day (1.3706), this is \~$47.06 USD per share, which means the total value of your VCN holdings is $32,942 USD. This is in the range from $0 \- 50,000.  
 * Line 5: You can likely ignore this (unless you are doing a §1291 purge).
 
-![][image2]
+![Form 8621: Part I][image2]
 
 Part II is where you make the QEF election. You make only the election to treat the PFIC as a QEF.
 
-![][image3]
+![Form 8621: Part II][image3]
 
 Part III is where you include your pro rata share of the Fund’s income, as computed above. You include your share of the Ordinary income and the Capital gains on lines 6a and 7a respectively. These values are carried down to lines 6c and 7c.
 
-![][image4]
+![Form 8621: Part III][image4]
 
 That’s it, you're done with Form 8621\!
 
@@ -171,10 +171,10 @@ Finally, we use the per-lot basis adjustments to update the cost basis of each l
 
 The “End-of-Year adjusted cost basis” values are what you should use for the initial basis of these lots at the start of the next tax year.
 
-[image1]: <image1.png>
+[image1]: <images/image1.png>
 
-[image2]: <image2.png>
+[image2]: <images/image2.png>
 
-[image3]: <image3.png>
+[image3]: <images/image3.png>
 
-[image4]: <image4.png>
+[image4]: <images/image4.png>
